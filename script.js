@@ -332,7 +332,7 @@ content.addEventListener('click', function() {
         text.innerHTML = "u know, i still love u yoll, event though we dont talk or chat for a long time ";
         play();
     } else if (scene == 47) {
-        text.innerHTML = "im very that i ever meet u yoll ";
+        text.innerHTML = "im very happy that i ever meet u yoll ";
         play();
     } else if (scene == 48) {
         text.innerHTML = "u know, akbar told me about the things that u didnt like form me, when i ask about ur friends long time ago";
